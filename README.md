@@ -3,20 +3,21 @@
 M.Sc. Robotics student at the **National University of Singapore**, coming from a materials-science background (B.Eng., Xi'an Jiaotong University).
 I work on **robot learning**, **legged locomotion**, **wearable sensing for human–robot interaction**, and **language / vision-language models for robots**.
 
-📫 qiuyuxin818@gmail.com
+📫 qiuyuxin818@gmail.com · 🌐 [packin-n.github.io](https://packin-n.github.io)
 
 ---
 
-### 🤖 Robotics projects
+### 🤖 Selected projects
 
 <p align="center"><img src="https://raw.githubusercontent.com/packin-n/fault-tolerant-go2-locomotion/main/docs/media/learned_vs_conventional.gif" width="70%" alt="Go2 walking on after a motor failure"></p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Fault-tolerant quadruped locomotion**](https://github.com/packin-n/fault-tolerant-go2-locomotion) · NUS ME5418 | Blind PPO policy for a Unitree Go2 that keeps walking to a goal with an unknown load after a motor fails mid-walk; teacher–student distillation (DAgger) into a deployable GRU policy | Isaac Lab, PyTorch, rsl_rl |
-| **Language-commanded robots** · NUS EE5112 ([TurtleBot3 / ROS 2](https://github.com/packin-n/llm-turtlebot3-ros2), [robot dog / MuJoCo](https://github.com/packin-n/llm-robodog-mujoco)) | TurtleBot3 that follows English commands (LLM parser → Nav2 navigation, VLM scene description and object approach with a lidar safety layer); MuJoCo quadruped with YOLOv8 search-and-approach | ROS 2 Jazzy, Gazebo, Nav2, MuJoCo |
-| [**Microchip label OCR**](https://github.com/packin-n/microchip-ocr-from-scratch) · NUS ME5411 | Image-processing pipeline from first principles plus CNN / SOM / MLP / SVM comparison, duplicate-aware evaluation and robustness study | Python, PyTorch |
-| [**Textile breath sensor + game**](https://github.com/packin-n/Textile-Breath-Sensor-With-Game) | Knitted respiration belt driving a breath-controlled Pygame game in real time (paper at E-Textiles 2026) | Arduino/ESP8266, Python, Pygame |
+- [**Fault-tolerant quadruped locomotion**](https://github.com/packin-n/fault-tolerant-go2-locomotion) (NUS ME5418) — blind PPO policy for a Unitree Go2 that keeps walking to a goal with an unknown load after a motor fails mid-walk, plus teacher–student distillation (DAgger) into a deployable GRU policy. *Isaac Lab, PyTorch*
+- [**Knitted respiration belt + breath-controlled game**](https://github.com/packin-n/Textile-Breath-Sensor-With-Game) — real-time breathing-phase detection from a knitted strain sensor driving a Pygame biofeedback game; paper at E-Textiles 2026. *ESP8266, Python*
+
+**Course projects:**
+[language-commanded TurtleBot3 (ROS 2, Nav2, VLM)](https://github.com/packin-n/llm-turtlebot3-ros2) ·
+[robot dog command interface (MuJoCo, YOLOv8)](https://github.com/packin-n/llm-robodog-mujoco) ·
+[microchip label OCR from first principles](https://github.com/packin-n/microchip-ocr-from-scratch)
 
 ### 📄 Publications
 
